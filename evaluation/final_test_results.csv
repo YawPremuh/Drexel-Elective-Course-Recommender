@@ -1,0 +1,17 @@
+query,query_type,tfidf_precision,tfidf_recall,tfidf_ndcg,semantic_precision,semantic_recall,semantic_ndcg,hybrid_precision,hybrid_recall,hybrid_ndcg
+using mathematics to optimize real-world systems,semantic,0.0,0.0,0.0,0.6,0.75,0.7365896932159578,0.4,0.5,0.44149241373678083
+law regulation business policy,lexical,0.2,0.25,0.3903800499921017,0.2,0.25,0.3903800499921017,0.2,0.25,0.3903800499921017
+understanding how laws affect companies and markets,semantic,0.2,0.2,0.16958010263680806,0.2,0.2,0.21398626473452756,0.4,0.4,0.30078518014914984
+deep learning neural networks computer vision,lexical,0.8,1.0,1.0,0.6,0.75,0.8318724637288826,0.6,0.75,0.8318724637288826
+designing and maintaining large software systems,semantic,0.6,1.0,0.8529278650606567,0.4,0.6666666666666666,0.5307212739772434,0.4,0.6666666666666666,0.7039180890341347
+understanding how government policy affects markets,semantic,0.2,0.16666666666666666,0.3391602052736161,0.8,0.6666666666666666,0.7860137352654724,0.8,0.6666666666666666,0.7860137352654724
+finance investments portfolio markets,lexical,0.8,1.0,0.9047172294870751,0.2,0.25,0.19519002499605084,0.4,0.5,0.4144299250118475
+low-level processor performance and hardware optimization,semantic,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+building models that learn patterns from images and data,semantic,0.2,0.2,0.16958010263680806,0.8,0.8,0.8687949224876582,0.8,0.8,0.830419897363192
+digital logic processors computer organization,lexical,0.4,0.4,0.4703652827859579,0.6,0.6,0.7227265726449519,0.8,0.8,0.8687949224876582
+learning how to choose investments and manage risk,semantic,0.2,0.2,0.3391602052736161,0.8,0.8,0.8539316501572937,0.6,0.6,0.7227265726449519
+portfolio management investments financial risk,lexical,0.8,0.8,0.8687949224876582,0.6,0.6,0.7227265726449519,0.8,0.8,0.8539316501572937
+I want to understand how CPUs execute instructions,semantic,0.0,0.0,0.0,0.6,0.75,0.5654495432396527,0.6,0.75,0.5143371794949736
+computer architecture embedded systems processors,lexical,0.6,0.5,0.639945385422766,0.4,0.3333333333333333,0.4703652827859579,0.4,0.3333333333333333,0.48522855511632257
+economics markets policy,lexical,0.4,0.4,0.27727342735504823,0.4,0.4,0.4703652827859579,0.4,0.4,0.5087403079104241
+optimization calculus mathematical modeling,lexical,0.6,0.75,0.8318724637288826,0.8,1.0,1.0,0.8,1.0,1.0

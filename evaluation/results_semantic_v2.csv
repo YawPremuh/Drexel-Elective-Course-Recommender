@@ -1,0 +1,11 @@
+query,query_type,tfidf_precision,tfidf_recall,tfidf_ndcg,semantic_precision,semantic_recall,semantic_ndcg
+machine learning artificial intelligence data science,lexical,0.8,0.6666666666666666,0.8687949224876582,0.6,0.5,0.7227265726449519
+building predictive intelligent systems,semantic,0.6,0.42857142857142855,0.639945385422766,0.4,0.2857142857142857,0.5087403079104241
+low-level processor performance and hardware optimization,semantic,1.0,1.0,1.0,0.8,0.8,0.8539316501572937
+computer architecture embedded systems processors,lexical,0.6,0.5,0.639945385422766,0.4,0.3333333333333333,0.5087403079104241
+finance investments portfolio markets,lexical,0.8,1.0,0.9047172294870751,0.4,0.5,0.34620964322385606
+investment portfolio construction and managing financial risk,semantic,0.4,0.6666666666666666,0.7653606369886217,0.2,0.3333333333333333,0.20210734650054757
+software engineering programming systems,lexical,1.0,1.0,1.0,0.4,0.4,0.30078518014914984
+designing and maintaining large software systems,semantic,0.6,1.0,0.8529278650606567,0.0,0.0,0.0
+economics markets policy,lexical,0.4,0.4,0.27727342735504823,0.2,0.2,0.21398626473452756
+understanding how government policy affects markets,semantic,0.2,0.16666666666666666,0.3391602052736161,0.6,0.5,0.7227265726449519

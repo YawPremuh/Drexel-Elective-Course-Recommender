@@ -1,0 +1,708 @@
+
+======================================================================
+BUSN
+======================================================================
+
+BUSN101 - Foundations of Business I
+Introduces the fundamental structures and functions of business organizations and the opportunities for career advancement within such organizations. Develops relevant business skills for professional success, emphasizing teams, communication, and real-world examples.
+
+BUSN102 - Foundations of Business II
+Exposes students to the external environments (local, national, and international) within which business organizations operate. Continues to build on important managerial and communication issues.
+
+BUSN105 - Applied Business Analysis
+This course is an introductory course in using spreadsheets as a tool to solve business problems. Through a series of hands-on exercises, the student will create, edit, and format worksheets while addressing problems in each of the functional areas including: marketing, accounting, finance, sports management. Topics include: creating, saving, retrieving, formatting, editing, printing, creating formulas, using functions, naming cells and ranges, creating tables, creating charts, defining range names, validating data, sorting and filtering data, maintaining file organization, and using templates. Each week, students will apply their knowledge of spreadsheets to explore business frameworks and approaches which will aid them in their co-op’s and higher-level coursework.
+
+BUSN111 - Foundations for Business
+Provides an integrated foundation for future business courses. Orients transfer and evening students to the main disciplines and functions of business, in both the internal and external environments; enables hands-on analysis of information and decision-making in a competitive arena; and provides an opportunity to develop teamwork and to enhance communication, presentation, and other management skills. This course cannot be used as part of your degree requirements if you were enrolled in the BUSN 101 Foundations of Business I and BUSN 102 Foundations of Business II sequence.
+
+BUSN211 - Peer Mentoring & Leadership Practicum
+This course is designed to highlight and develop mentoring and leadership skills required to guide and assist incoming freshmen in their transition to college. Students will develop critical thinking as it relates to leadership and the integration of those skills. The course is experiential in nature as students will immediately look to apply knowledge gained within the course.
+
+BUSN350 - Thinking (A)Broad - An Intensive Course Abroad in Business
+This course will provide students with a one-week global experience as an intensive course abroad (ICA). It will be combined with a pre-term or post-term program instruction during the term offered. Course themes will vary depending upon the location and topic of focus, as well as with any partnering institutions, universities or companies. Faculty approval is required and students must apply through the Drexel Education Abroad website. There will be a program fee for the travel portion of the course. This course can be taken as an Honors option with departmental approval. Examples include Global Projects and Teams in Germany, Global Sustainable Leadership in the UK, and Global Project Leadership in The Netherlands.
+
+BUSN370 - Healthcare Value Creation
+This course presents the principles and dynamics of the U.S. healthcare industry through the business lens of industry, patients, providers, healthcare facilities and technology. The class will be using key readings, case studies, guest speakers, and didactic lectures. Students will analyze the institutional, social, economic/financial and political forces in the field of healthcare and modern healthcare. This course introduces an overview to the healthcare stakeholders in a variety of settings, Students will also examine current trends in modern healthcare delivery. All students in all disciplines have the ability to add to the dynamic classroom discussions and debates.
+
+BUSN430 - Mentoring & Leadership Development Practicum
+The role of the Peer Mentor is one of a role-model, tutor and trusted colleague. This course is designed to teach mentoring skills required by Teaching Assistants in BUSN 101 and for early career managers.
+
+BUSN431 - Mentoring & Leadership Development Practicum
+The role of the peer mentor is one of a role model, tutor and trusted colleague. This course is designed to teach mentoring skills required by Teaching Assistants in BUSN 102 and for early career managers.
+
+======================================================================
+CS
+======================================================================
+
+CS150 - Computer Science Principles
+An introduction to computer science principles: the big ideas and computational thinking practices central to computer science, and the societal impact of computing and information technology. Exposure to algorithms, big data, machine learning, privacy, security and digital citizenship while introducing and reinforcing the importance of programming.
+
+CS164 - Introduction to Computer Science
+An introduction to the field of computer science. Exposure to core areas (selected from algorithms, artificial intelligence, computer architecture, databases, graphics, human-computer interaction, programming languages, scientific computation, software engineering) while introducing and reinforcing the importance of programming.
+
+CS171 - Computer Programming I
+Introduces fundamental concepts of computing including memory, instructions, function calls, and activation records. Covers fundamentals of structured computer programming in the language of instruction: variables, input and output, expressions, assignment statements, conditionals and branching, subprograms, parameter passing, repetition, arrays, top-down design, testing, and debugging.
+
+CS172 - Computer Programming II
+Covers object-oriented design, inheritance hierarchies, information hiding principles, string processing, recursion, good programming style, documentation, debugging, and testing.
+
+CS175 - Advanced Computer Programming I
+Advanced programming in language of instruction at an accelerated pace: introduces fundamental concepts of computing including memory, instructions, function calls, and activation records. Covers fundamentals of structured computer programming in the language of instruction: conditionals and branching, subprograms, parameter passing, repetition, arrays, top-down design, testing, and debugging. Supplements basic topics with deeper presentation of advanced techniques for those with some incoming programming experience.
+
+CS180 - Introduction to Artificial Intelligence & Machine Learning
+This introductory course provides a broad exploration of artificial intelligence (AI) and machine learning (ML), focusing on fundamental concepts, real-world applications, and emerging trends. Students will learn about the history of AI, problem-solving strategies, search algorithms, adversarial agents, classification and clustering techniques, neural networks and deep learning, reinforcement learning, generative AI, large language models, and AI in games. Ethical considerations, societal impacts, and the future of AI will also be discussed. No prior programming experience is required.
+
+CS190 - Selected Computer Language
+Focuses on programming in a selected language of interest. Course content, language, and prerequisites may vary according to instructor, with emphasis on applications for which the language is designed. May be repeated for credit.
+
+CS260 - Data Structures
+Data structures form the basis for the programmer's toolbox. Students will become familiar with the basic data structures and learn to modify or create on their own. Additionally, they will learn several algorithms that use these data structures in solving common problems such as searching and sorting, that involve sequentially, pairwise, or hierarchically related data. Further, students will learn data abstraction, how to separate interface from implementation, and viewing a problem simply in terms of functional requirements and dependencies. Throughout the course, students will develop abstract thinking and problem-solving skills.
+
+CS265 - Advanced Programming Tools and Techniques
+Introduction to the basic principles of programming practice: testing, debugging, portability, performance, design alternatives, and style. Application in a variety of programming languages, programming environments, and operating systems. Introduction to tools used in the software development process for improving program functionality, performance, and robustness.
+
+CS270 - Mathematical Foundations of Computer Science
+Introduces formal logic and its connections to Computer Science. Students learn to translate statements about the behavior of computer programs into logical claims and to prove such assertions using both traditional techniques and automated tools. Considers approaches to proving termination, correctness, and safety for programs. Discusses propositional and predicate logic, logical inference, recursion and recursively defined sets, mathematical induction, and structural induction.
+
+CS277 - Algorithms and Analysis
+Introduces foundational concepts in Computer Science theory, including computability, decidability, the Turing Machine, and algorithmic complexity. Applies concepts underlying graph theory and automata to current topics in computing to create contextualized connections between theory and practice.
+
+CS281 - Systems Architecture
+Covers internal function and organization of digital computers, including instruction sets, addressing methods, input-output architectures, central processor organization, machine language, and assembly language.
+
+CS283 - Systems Programming
+This course introduces computer systems, including interaction of hardware and software through the operating system, from the programmer's perspective. Three fundamental abstractions are emphasized: processes, virtual memory, and files. These abstractions provide programmers a common interface to a wide variety of hardware devices. Topics covered include linking, system level I/O, concurrent programming, and network programming.
+
+CS300 - Applied Symbolic Computation
+This course covers the fundamentals of symbolic mathematical methods as embodied in symbolic mathematics software systems, including: fundamental techniques, simplification of expressions, solution of applications problems, intermediate expressions swell, basic economics of symbolic manipulation, efficient solution methods for large problems, hybrid symbolic/numeric techniques.
+
+CS303 - Algorithmic Number Theory and Cryptography
+Covers fundamental algorithms for integer arithmetic, greatest common divisor calculation, modular arithmetic, and other number theoretic computations. Algorithms are derived, implemented and analyzed for primality testing and integer factorization. Applications to cryptography are explored including symmetric and public-key cryptosystems. A cryptosystem will be implemented and methods of attack investigated.
+
+CS314 - Computing in the Small
+Explores the technologies and techniques associated with microcontrollers and Systems on Chips (SOCs) as well as their use in embedded systems. A major focus is on developing software to control input and output devices.
+
+CS345 - Computer Game Design and Development
+This course introduces students to the computer game design process. Students also learn how the individual skills of modeling, animation, scripting, interface design and story telling are coordinated to produce interactive media experiences for various markets, devices and purposes.
+
+CS352 - Processor Architecture & Analysis
+This course covers performance evaluation and benchmarking, pipelining, superscalar processors, multiprocessors, and interfacing processors and peripherals. The memory hierarchy, including cache and virtual memory, are also explored from a programmer's perspective with high-performance computing techniques in mind.
+
+CS360 - Programming Language Concepts
+Introduces the design and implementation of modern programming languages: formal theory underlying language implementation; concerns in naming, binding, storage allocation and typing; semantics of expressions and operators, control flow, and subprograms; procedural and data abstraction; functional, logic, and object-oriented languages. Students will construct an interpreter for a nontrivial language.
+
+CS361 - Concurrent Programming
+Covers programming of concurrent, cooperating sequential processes. Studies race conditions, critical sections, mutual exclusion, process synchronization, semaphores, monitors, message passing, the rendezvous, deadlock, and starvation.
+
+CS370 - Operating Systems
+Explores the internal algorithms and structures of operating systems: CPU scheduling, memory management, file systems, and device management. Considers the operating system as a collection of cooperating sequential processes (servers) providing an extended or virtual machine that is easier to program than the underlying hardware. Topics include virtual memory, input/output devices, disk request scheduling, deadlocks, file allocation, and security and protection.
+
+CS375 - Web Development
+Introduction to web development with a focus on programming full-stack web applications. Covers front-end topics like HTML, CSS, and client-side JavaScript, and back-end topics like web servers and databases.
+
+CS377 - Software Security
+An introduction to foundational systems concepts underpinning the broad area of software security. Topics covered include access control, software vulnerabilities such as buffer overflows and race conditions, insecurity in software, cryptocurrency, malware, and operating systems security.
+
+CS380 - Artificial Intelligence
+Explores the foundations of artificial intelligence, including overviews of problem solving, basic and adversarial search, logical agents, natural language processing, machine learning, reinforcement learning, neural networks, deep learning, generative AI, and related special topics, along with their applications to real-world problems.
+
+CS383 - Machine Learning
+This course covers the fundamentals of modern statistical machine learning. Lectures will cover the theoretical foundation and algorithmic details of representative topics including probabilities and decision theory, regression, classification, graphical models, mixture models, clustering, expectation maximization, hidden Markov models, and weak learning.
+
+CS385 - Evolutionary Computing
+This course covers computational intelligence approaches to problem solving for classification, adaptation, optimization, and automated control. Methods covered will include evolutionary programming/genetic algorithms, genetic programming, neural networks, swarm optimization, and fuzzy logic.
+
+CS387 - Game AI Development
+This course focuses on artificial intelligence (AI) techniques for computer games. Students will learn both basic and advanced AI techniques that are used in a variety of game genres including first-person shooters, driving games, strategy games, platformers, etc. The course will emphasize the difference between traditional AI and game AI, the latter having a strong design component, focusing on creating games that are “fun to play.” Topics include path-finding, decision-making, strategy and machine learning in games.
+
+CS417 - Reinforcement Learning
+Reinforcement Learning (RL) has emerged as a powerful paradigm for creating intelligent, autonomous agents capable of learning from their interactions with the environment. This course provides a comprehensive understanding of key theoretical concepts, and students will learn about the core challenges and approaches, including generalization and exploration. Through a combination of theoretical lectures and hands-on coding projects, students will learn key concepts in RL, including MDPs, dynamic programming, deep RL, and the latest advances in model-based and model-free RL algorithms.
+
+CS429 - Software Defined Radio Laboratory
+This laboratory course takes a Software-Defined Radio (SDR) implementation approach to learn about modern analog and digital communication systems. Software defined radio uses general purpose radio hardware that can be programmed in software to implement different communication standards. We will begin by discussing the basic principles of wireless radio frequency transmissions and leverage this knowledge to build analog and digital communication systems. Knowledge of these techniques and systems will provide a platform that can be used in the class project for further exploration of wireless networking topics such as cybersecurity, cognitive radio, smart cities, and the Internet of Things.
+
+CS430 - Computer Graphics
+The course presents the fundamental geometric representations and drawing algorithms of computer graphics through lectures and programming assignments. The representations include lines, curves, splines, polygons, meshes, parametric surfaces and solids. The algorithms include line drawing, curve and surface evaluation, polygon filling, clipping, 3D-to-2D projection and hidden surface removal.
+
+CS432 - Interactive Computer Graphics
+This is a project-oriented class that covers the concepts and programming details of interactive computer graphics. These include graphics primitives, display lists, picking, shading, rendering buffers and transformations. Students will learn an industry-standard graphics system by implementing weekly programming assignments. The course culminates with a student-defined project.
+
+CS435 - Computational Photography
+Fundamentals of computational photography, an interdisciplinary field at the intersection of computer vision, graphics, and photography. Covered topics include fundamentals of cameras, novel camera designs, image manipulation, single-view modeling, and image-based rendering with an emphasis on learning the computational methods and their underlying mathematical concepts through hands-on assignments.
+
+CS438 - Game Engine Programming
+The goal of this course is to learn the general principles and techniques required to build a game engine from scratch. The course covers basic programming techniques for games, but without focusing on any specific programming language nor platform. Topics include game engine architecture, game loops, real-time 2D and 3D rendering, collision detection, input handling, networking, animation, scripting, Game AI, and 2D and 3D physics simulation. Additionally, students will also gain knowledge of existing game engines.
+
+CS440 - Theory of Computation
+Finite automata, regular sets, and regular expressions; pushdown automata, context-free languages, and normal forms for grammars; Turing machines and recursively enumerable sets; Chomsky hierarchy; computability theory.
+
+CS441 - Compiler Implementation
+Covers the fundamentals of optimizing compilers and code generation, including compiler intermediate representations, basic compiler optimizations, program analyses to enable optimizations (such as value numbering), and generation of efficient code (register allocation and instruction selection).
+
+CS455 - Computational Network Neuroscience
+This course provides a broad introduction to computational network neuroscience, also known as connectomics, which is an interdisciplinary field between medicine, neuroscience, machine learning, and graph theory to students coming from a computing background. Processing of neuroimaging data to obtain brain networks, its analysis using basic statistical methods as well as advanced machine learning techniques, with applications on healthy and various patient populations will be covered. After taking the course, the student will become prepared for a postgraduate level research experience in the burgeoning field of connectomics.
+
+CS457 - Data Structures and Algorithms I
+This course covers techniques for analyzing algorithms, including: asymptotic analysis, recurrence relations, and probabilistic analysis; data structures such as hash tables and binary trees; algorithm design techniques such as dynamic programming, greedy methods, and divide & conquer, as well as graph algorithms for graph traversal, minimum spanning trees, and shortest paths.
+
+CS458 - Data Structures and Algorithms II
+This course covers the amortized analysis of algorithms and data structures; Fibonacci heaps; graph algorithms for maximizing network flow and computing minimum all pairs shortest paths; string matching algorithms; NP-Completeness and approximation algorithms.
+
+CS461 - Database Systems
+Covers topics including structure and function of database systems, normal form theory, data models (relational, network, and hierarchical), query processing (ISBL), relational algebra and calculus, and file structures. Includes programming project using DBMS.
+
+CS463 - Cloud Native Platform Engineering
+Introduction to various aspects of software design, development and architecture used to create modern cloud computing software products, that run cost-effectively at scale. Focus will be placed on covering software engineering concepts, techniques and technologies used to build and deploy applications that run at scale on cloud infrastructure. Key topics include cloud native platform engineering concepts such as developing and deploying infrastructure to support a modern API-based application in the cloud.
+
+CS465 - Privacy and Trust
+This course will motivate the need for privacy protection and introduce basic privacy properties such as anonymity, unlinkability or unobservability. We will then discuss how these properties can be formalized, modeled and measured. The course will provide a broad overview of the state-of-the-art in privacy technologies, explain the main issues that these technologies address, what the current solutions are able to achieve, and the remaining open problems.
+
+CS472 - Computer Networks: Theory, Applications and Programming
+Introduction to computer networking theory, applications and programming, focusing on large heterogeneous networks. Broad topdown introductions to computer networking concepts including distributed applications, socket programming, operation system and router support, router algorithms, and sending bits over congested, noisy and unreliable communication links.
+
+CS475 - Network Security
+An introduction to foundational systems concepts underpinning the specialized area of network security. Focus to be given to security issues pertaining to the Data Link, Network, and Transport layers of the network stack. Topics include packet sniffing and spoofing, as well as MAC, IP, ICMP, TCP, and UDP attacks.
+
+CS476 - High Performance Computing
+This course is an introduction to high performance computing, including concepts and applications. Course contents will include discussions of different types of high performance computer architectures (multi-core/multi-threaded processors, parallel computers, etc), the design, implementation, optimization and analysis of efficient algorithms for uni-processors, multi-threaded processors, parallel computers, and high performance programming.
+
+CS478 - Advanced Web Development
+Deeper dive into web development with a focus on programming full-stack web applications. Topics may include front-end frameworks, API architecture, authentication, deployment, security, and testing.
+
+CS479 - Advanced Network Security
+A treatment of advanced systems concepts underpinning the specialized area of network security. Focus to be given to security issues pertaining to the Application layer of the network stack. Topics include security attacks on Firewalls and DNS, as well as attacks on Web Applications such as Cross-Site Request Forgery, Cross-Site Scripting, and SQL Injection.
+
+CS481 - Advanced Artificial Intelligence
+This course covers topics in representation, reasoning, and decision-making under uncertainty; learning; solving problems with time-varying properties. Assignments applying AI techniques toward building intelligent machines that interact with dynamic, uncertain worlds will be given.
+
+CS482 - Robust Machine Learning
+This course introduces students to the understanding about the robustness and vulnerability of current state-of-the-art machine learning systems. Lectures will cover the theoretical foundation and algorithmic details of different types of adversarial attack and defense methods accordingly on multiple machine learning tasks including image classification, object detection, natural language processing, etc. Students will understand the intriguing property of deep learning systems and know the significance of robust and trustworthy machine learning.
+
+CS486 - Topics in Artificial Intelligence
+A variety of special topics are offered in artificial intelligence (AI) including: intelligent time-critical reasoning, knowledge-based agents, machine learning, natural language processing, and geometric reasoning. This course may be repeated for credit as topics vary.
+
+======================================================================
+DSCI
+======================================================================
+
+DSCI351 - Recommender Systems
+Recommender systems are electronic commerce information filtering systems to predict items that the users may have interest in. The goal of this course is to provide an overview of recommender systems, including content-based and collaborative algorithms for recommendation, programming of recommender systems, and evaluation and metrics for recommender systems. The course introduces all relevant topics of Recommender Systems: overview, non-personalized recommendation, content-based recommending, neighborhood-based collaborative filtering, recommender system evaluation and advanced topics. Students will gain hands-on experiences with assignments and a term project.
+
+DSCI471 - Applied Deep Learning
+The goals of this course are to introduce basic theory of deep learning in data science applications, to understand how deep learning algorithms work at a high level, and to apply deep learning algorithms to key data science problems in different disciplines. The course introduces all relevant topics in deep learning: neural networks, backpropagation, convolution neural networks, recurrent neural networks and deep reinforcement learning. Students will be exposed to various representative algorithms in the concept level and learn their trade-offs. Students will gain hands-on experiences with assignments and a term project. Students will be prepared to attack new problems using various deep learning methods.
+
+======================================================================
+ECEC
+======================================================================
+
+ECEC201 - Advanced Programming for Engineers
+This course will cover advanced usage and understanding of programming concepts using the C programming language within a Linux development environment. C will serve as a foundation for future embedded firmware and system level software authorship as well as a means to better understand the underlying program execution model and memory organization used by modern computing systems.
+
+ECEC204 - Design with Microcontrollers
+Offers hands-on experience in the design of controllers that incorporate microcontrollers as an embedded component in a larger system. The microcomputer topics to be studied will include architecture, software, programming and interfaces.
+
+ECEC302 - Digital Systems Projects
+Studies the theory of digital system design and the topdown design methodology using hardware description language and software tools for simulation, synthesis and Field Programmable Gate Array (FPGA) implementation.
+
+ECEC353 - Systems Programming
+This course introduces computer systems, including interaction of hardware and software through the operating system, from the programmer's perspective. Three fundamental abstractions are emphasized: processes, virtual memory, and files. These abstractions provide programmers a common interface to a wide variety of hardware devices. Topics covered include linking, system level I/O, concurrent programming, and network programming.
+
+ECEC355 - Computer Organization & Architecture
+This course will cover the principles of designing microprocessors using solid engineering fundamentals and quantitative cost/performance trade-offs. Topics will cover computer performance from hardware and software perspective, instruction set architectures focusing on RISC-V, arithmetic for computers, processor datapath and control, single cycle microarchitectures, and pipeline architectures. The course will introduce issues in pipeline design and techniques to solve these issues.
+
+ECEC356 - Embedded Systems
+Lectures will cover theoretical concepts of embedded and cyber‐physical systems including discrete and continuous dynamics, hybrid systems, state machines, concurrent computation, embedded systems architecture and scheduling. Lab involves programming embedded applications for the decentralized software services architecture using C# and the Microsoft Robotics Software Development Kit (SDK) together with the hardware image processing and tracking capabilities of the Kinect sensor.
+
+ECEC357 - Introduction to Computer Networks
+History of the Internet; introduction to packet switching, circuit switching and virtual circuit switching; statistical multiplexing; protocol layering; metrics of network performance including bandwidth, delay and loss; medium access protocols and Ethernet; routing algorithms; end-to-end issues; flow and congestion control; an overview of application layer protocols.
+
+ECEC402 - Digital System Projects Embedded Design
+A project-based course on real-time applications using Field Programmable Gate Array (FPGA), embedded processors (software), IP (Intellectual Property) cores library and custom IP cores.
+
+ECEC412 - Modern Processor Design
+This course introduces modern processor design in a systematic manner. It discusses dynamically scheduled superscalar techniques including advanced branch prediction, performance analysis of static and dynamic branch prediction techniques, cache design principles, cache replacement policies, techniques to exploit instruction-level parallelism via out-of-order execution, and techniques to tolerate long memory latencies via speculative and run-ahead executions. The course provides a comprehensive coverage of modern practices in processor design.
+
+ECEC413 - Introduction to Parallel Computer Architecture
+Students will develop parallel algorithms for shared-memory parallel computers using pthreads and OpenMP programming interfaces. The course will also teach students how to develop parallel algorithms for the graphics processing unit (GPU) and implement them using the CUDA programming interface. Students will be introduced to the architecture of a modern GPU and to the CUDA programming interface; and will gain proficiency in general purpose programming on the GPU.
+
+ECEC414 - High Performance Computing
+This course is an introduction to high performance computing, including both concepts and applications. Course contents will include discussions of different types of high performance computer architectures (multi-core/multi-threaded processors, parallel computers, etc.), the design, implementation, optimization and analysis of efficient algorithms for uni-processors, multi-threaded processors, and parallel computers, and high performance programming.
+
+ECEC421 - Introduction to Operating Systems I
+Covers basic concepts of computer operating systems, including multiprocessing and multiprogramming systems, lock operations, synchronization, and file structures.
+
+ECEC422 - Introduction to Operating Systems II
+Further develops the topics of ECEC 421 . Spring.
+
+ECEC432 - Internet Architecture and Protocols
+Covers architecture, protocols, and services of the Internet with an analytical approach focused on design principles; Internet architecture and topology; architecture of web and mail servers; router architectures; routing protocols; multicasting; multimedia over IP and associated protocols; Quality-of-Service issues in the Internet.
+
+ECEC433 - Network Programming
+Covers application layer protocol and how applications use the transport layer; principles and practice of network programming; the client-server model; concurrent processing; introduction to sockets and related functions client and server software design with examples; principles, issues and challenges in e-mail and web application protocols; security protocols; and network life system concepts.
+
+ECEC457 - Security in Computing
+The course introduces ideas from Cryptography and Fault Tolerant Computing. Cryptography studies how to artificially create distortions that being interwoven with computations mask them from eavesdropping. Fault Tolerance studies techniques of suppressing effects of natural noises that operate in computation channels. The course deals with both some introductory issues in Public Key Cryptography and some important aspects of designing Fault Tolerant Systems.
+
+ECEC459 - Testing of Hardware
+Testing has become the largest expense item in the semiconductor industry. There is rapidly being developed new techniques in testing, design for test and built-in self-test because no existing set of techniques can satisfy the existing and future needs. The course reviews, in a unified way, important issues in testing and diagnosis of hardware. Together with the "Security in Computing" course, it brings a design engineer student to the state of the art level in the field.
+
+ECEC474 - ASIC Design I
+This course will focus exclusively on digital CMOS Application Specific Integrated Circuit (ASIC) systems design and automation. The ASIC physical design flow, including logic synthesis, floorplanning, placement, clock tree synthesis, routing and verification will be presented. These back-end physical design flow steps will also be covered through hands-on practice using industrial VLSI CAD tools. Contemporary design practices will be reviewed and presented in experiments.
+
+ECEC475 - ASIC Design II
+Design and analysis of Application Specific Integrated Circuits (ASICs) will be covered from a systems design perspective. System timing, arithmetic building block and memory block design processes will be presented. Design tasks in a quarter-long, small-complexity processor design project will cover the back-end of the IC design flow range, from RTL synthesis to timing and power analysis. Projects will be performed in a hierarchical group, similar to an industrial setting, with other graduate and undergraduate students.
+
+ECEC476 - Hardware Security & Trust
+The course covers a broad range of current topics in the areas of security and protection of modern integrated circuits. The covered material includes cryptographic processor and processing overhead, physical and invasive attacks, side-channel attacks, physically unclonable functions, hardware-based true random number generators, watermarking of intellectual property, FPGA security, passive and active metering for prevention of piracy, access control, and emerging threats to current and next- generation technologies.
+
+ECEC486 - Cell and Tissue Image Analysis
+Theory of supervised and unsupervised pattern recognition techniques, with practical programming projects.
+
+ECEC487 - Pattern Recognition
+Theory of supervised and unsupervised statistical pattern recognition, presented through practical programming techniques.
+
+======================================================================
+ECON
+======================================================================
+
+ECON201 - Principles of Microeconomics
+What is produced in an economy? How is it produced? Who gets the product? When do markets succeed or fail? To answer these and many other fundamental questions related to the real-world behavior of consumers and firms, this course will teach you how to think like an economist. It will introduce you to economics and microeconomic theory with an emphasis on policy and empirical applications. You will develop skills, insights, and working knowledge of economics that are crucial for successful decisions by consumers, business executives, policymakers, entrepreneurs, and global leaders.
+
+ECON202 - Principles of Macroeconomics
+Examines measurement, growth, and fluctuation of aggregate economic activity. Includes national income accounting and explains determination of output, employment, and price level. Also provides an introduction to international economics, money and banking, and economic policy. Some or all pre-requisites may be taken as either a pre-requisite or co-requisite. Please see the department for more information.
+
+ECON203 - [WI] Survey of Economic Policy
+This course will introduce students to the application of economic principles for a variety of policy-relevant topics covered in more advanced economics classes. Examples of applications may include the analysis of financial and economic crises, mergers, free trade agreements, social security, and unemployment.
+
+ECON240 - Economics of Health Care Systems
+Examine the health care industry from an economic perspective, including demand, cost-benefit analysis, insurance, supply constraints, and the role of the government.
+
+ECON248 - Mathematical Models in Economics
+The purpose of the Mathematical Models in Economics course is to cover basic calculus optimization as applied in economics contexts to prepare students for intermediate level economics courses. While the main tools for the course are obviously math tools, they are math used in business and economic analysis, modeling, and research. The course will go over applications of unconstrained and constrained optimization to microeconomics, macroeconomics, and econometrics and make the connections between the tools we cover and their uses. That will also include both single and multi-variate calculus applications and the conditions for optimality. Economic interpretation of the math is more important than the math itself and the real focus of the course.
+
+ECON250 - Game Theory and Applications
+Introduces the basic ideas of game theory with a minimum of mathematics; and discuses application to economics, politics, business, behavioral science, philosophy, population biology and engineering.
+
+ECON260 - Economics of Small Business
+Discusses economic topics relevant to the role and varieties of small businesses in industrialized economies, and to government policy with respect to small business.
+
+ECON270 - Using Big Data to Solve Economic and Social Problems
+This course shows how big data can be used to understand and address some of the most important social and economic problems of our time. The course introduces students to research questions and policy applications in economics and social science in a non-technical manner that does not require prior coursework in economics or statistics, making it suitable both for students exploring economics for the first time as well as for more advanced students. The course will cover topics such as equality of opportunity, education, innovation and entrepreneurship, health care, climate change, tax policy, globalization, and the COVID-19 pandemic. In the context of these topics, the course will also introduce the basics of data science, including regression, causal inference, and machine learning.
+
+ECON301 - Microeconomics
+Examines theory of the firm and theory of the consumer in a rigorous fashion. Also covers risk and uncertainty, price determination, market failures, and analysis of various government policies.
+
+ECON321 - Macroeconomics
+Provides an in-depth introduction to dominant theories behind short-run economic fluctuations and long-run economic growth. Employs both mathematical and graphical tools to discuss determination of output, employment, and price level in the aggregate economy. Also covers effectiveness of monetary and fiscal policies in dealing with unemployment and inflation.
+
+ECON322 - [WI] Economics Seminar
+Requires research and writing of a scholarly paper on a topic in economics approved by an appointed faculty adviser.
+
+ECON324 - Economics of Happiness
+This course will discuss applications of survey studies of subjective well-being or “happiness” to economics and public policy, with some of the philosophic issues that arise from this.
+
+ECON326 - [WI] Economic Ideas
+Covers the history of economic thought and development of different schools of thinking in economics.
+
+ECON330 - Managerial Economics
+Covers applied economics relevant for decision-making processes. Emphasizes profit management, demand and cost analysis, pricing, and government policy.
+
+ECON331 - International Macroeconomics
+This course covers fundamental issues in open economy macroeconomics. We will learn about how fiscal and monetary policy work when the economy is open to international trade in goods and services and to international capital flows. We will also study the effects of these policies on the current account and the exchange rate. The course treatment will be mainly theoretical. However, we will frequently refer to features of the international financial markets data, and we will use examples, case studies, readings, videos and policy applications to illustrate the findings of the theory and/or to try to bridge the gap between the predictions of theoretical models and real world developments.
+
+ECON334 - Public Finance
+This course explores the role of government in the economy. Students will analyze the rationales for government policies as well as their implications for equity and efficiency. Much of the course will center on current policy issues related to the national debt, Social Security, education, environmental protection and taxation. Both theoretical applications and empirical findings will be discussed.
+
+ECON336 - Labor Economics
+Develops an understanding of how labor institutions operate to determine wages and employment. Examines alternative policy questions involving unemployment and inflation, collective bargaining, investment in education and training, and other labor-related questions. Requires students to apply theoretical and empirical abilities to research a labor-related issue and improve the ability to think clearly and communicate effectively.
+
+ECON338 - Industrial Organization
+Examines observational studies of industries with respect to competitive or non-competitive structure, conduct, and performance. Considers implications of profitability, technological innovation, antitrust policy, and competitiveness in trade. Reviews problems of measurement and sources of data.
+
+ECON342 - Economic Development
+Covers topics including driving forces of economic growth, economic planning, income distribution and poverty, labor migration, capital markets and saving, international debt problems and global economic crisis. Emphasizes underlying theories and realities of economic growth and development of less developed economies and emerging economies.
+
+ECON344 - Comparative Economic Systems
+Covers theory and contemporary practices of capitalism, socialism, fascism, and the welfare state as economic systems.
+
+ECON348 - Mathematical Economics
+Discusses the application of mathematics in economic models, with extensive discussion of economic applications of linear algebra and calculus. Considers implications of the assumptions of maximization of profits and utility. Stresses mathematical models and techniques useful in statistical applications of economics.
+
+ECON350 - [WI] Applied Econometrics
+Applies statistics to economics, with emphasis on the special problems of statistical analysis of economic data, sources of data, and examples of applications and models. Covers forecasting the impacts of changing economic policy and of developments in industrial markets using economic-statistical models.
+
+ECON351 - Resource and Environmental Economics
+Examines the microeconomic and quantitative aspects of markets for both renewable and exhaustible resources, and the interaction between the energy and resource sectors of the economy and between the productive sectors of the economy and the natural environment, with evaluation of major public policy initiatives and issues in these areas.
+
+ECON354 - Money and Banking
+This is a course about the role of money and financial intermediation in modern economies and therefore the environment in which businesses operate. The course is organized around three sets of questions. First, what is money and why is it necessary? How can seemingly worthless paper serve a key purpose in a market economy? Second, what is the role of banks, both historically and in the more complex financial system of today? What are the origins of banking panics such as those experienced at the onset of the Great Depression or during the 2007-08 financial crisis? Third, how do central banks conduct monetary policy and what types of policies should the Federal Reserve and other government agencies follow to prevent financial crises?.
+
+ECON360 - Time Series Econometrics
+Introduce time-series econometric models and provide tools for empirical analysis using time-series economic and financial data, with specific emphasis on application and forecasting.
+
+ECON361 - Health Economics
+This course covers the economics of health and health care. Students will study how health is produced, how health insurance markets work, the government role in health care, cost benefit analysis, and the markets for medical education, pharmaceuticals and physician and hospital services. Students will learn to analyze health systems on grounds of efficiency and equity, and to assess the credibility of research in health economics and health policy. This course should be of interest to students who are interested in public policy issues surrounding health, health care, health in developing nations and health care reform.
+
+ECON365 - Behavioral Economics
+This course provides a systematic introduction to behavioral economics, the field aimed at modeling and understanding how individuals make decisions based on psychological and experimental evidence. The course will introduce the main behavioral patterns underlying some of the most important areas of economic decision making. Examples include consumption and saving decisions, choice under risk, as well as social and strategic interactions. Students will also learn the models that try to explain these behaviors and their applications to policy making.
+
+ECON366 - Topics in Behavioral Economics
+This course covers important topics in behavioral economics, the field aimed at modeling and understanding how individuals make decisions based on psychological and experimental evidence. The course focuses on behavioral insights about social and strategic interaction, behavioral industrial organization, behavioral economic policy and experimental economics. The course will also introduce students to empirical analysis of choice data and to the design and implementation of experiments.
+
+ECON370 - Experiments and Causality in Economics
+This course covers state-of-the-art statistical techniques for identifying causal effects. Students will study these techniques by applying them to data used in published papers from a variety of fields in economics and social science (e.g. health, labor, environment, business, taxation).
+
+ECON380 - Economic Crises: The American Experience
+This class examines the economic and political events of the U.S. in the 19th, 20th and early 21st centuries. The course combines economics, politics, and history to get a wide (but by no means comprehensive) view of the issues, politics, and events that have shaped the course of the US economy for the last 100+ years. Special attention will be given to economic panics and crises and how financial markets respond to calamity, including what gave rise to panics and crises, and their aftermath, along with a study of how they shaped future institutions, regulations, and policy.
+
+======================================================================
+FIN
+======================================================================
+
+FIN150 - Financial Literacy
+Financial literacy is designed to help students understand their personal financial lives. Students will be exposed to how to make everyday decisions (e.g., rent/buy a house or lease/own a car) as well as understand credit cards, student loans, consumer purchasing decisions, insurance, and other financial decisions.
+
+FIN301 - Introduction to Finance
+Covers financial structure of a corporation, short-and long-term financial policies, sources and uses of capital funds, asset valuation, capital budgeting, and corporate growth.
+
+FIN302 - Intermediate Corporate Finance
+Provides an in-depth treatment of long-term financing decisions, including estimation of the cost of capital, financial leverage, dividend policy, and working capital analysis.
+
+FIN321 - Investment Securities & Markets
+Covers stocks, bonds, other investment vehicles, and operation and regulation of the stock market.
+
+FIN323 - Risk Management
+Provides a fundamental understanding of risk and return, modern portfolio theory, asset pricing models, performance evaluation, and the use of derivatives to hedge and manage risk.
+
+FIN325 - Financial Institutions and Markets
+Covers understanding of the financial system from the money-creation process to the functioning of the Federal Reserve System to the role and management of financial institutions.
+
+FIN330 - Derivative Securities
+The analysis and pricing of derivative securities including futures and options: applications to risk management and portfolio management.
+
+FIN332 - Investment Analysis
+Introduces investment analysis, with particular emphasis on financial statement analysis.
+
+FIN335 - Entrepreneurial Finance
+The purpose of the course is to bring financial management decision, tools and techniques typically applied in corporate contexts into the realm of entrepreneurship. This course presents the importance of understanding and applying entrepreneurial finance methods and tools to help ensure a successful venture.
+
+FIN339 - Fintech
+This course examines the growing FinTech industry, which is short-hand for Financial Technology. FinTech is defined as the set of new technologies and innovations in the delivery of financial services. The course will compare these innovations to their more traditional counterparts considering both the benefits of these FinTech innovations, as well as their limitations.
+
+FIN340 - Seminar in Finance
+Covers current topics and selected cases in finance.
+
+FIN341 - Applied Portfolio Management
+This course covers topics related to portfolio management. Students will learn how to analyze industries, select securities for inclusion in investment portfolios, and analyze portfolio performance. Students will participate in the management of a real investment portfolio for the duration of the course.
+
+FIN342 - Advanced Portfolio Management
+This course covers advanced topics related to portfolio management. Students will learn how to analyze industries and the investment potential of individual securities in depth. They will also learn advanced methods for analyzing portfolio performance and investment strategy. Students will participate in the management of a real investment portfolio for the duration of the course.
+
+FIN345 - Mergers & Acquisitions
+The purpose of this course is to guide students to a better understanding of mergers (forming a new company by combining with another firm) and acquisitions (purchasing another firm) from the perspective of a corporation. Students will analyze the process in which one firm identifies potential other firms to take over and how to calculate the value of these firms. Further, student will be exposed to additional issues that arise when corporations undertake mergers and acquisitions.
+
+FIN346 - Global Financial Management
+Examines the investment and financing strategies of multinational corporations. Covers topics including capital acquisition in the international environment, international investment borrowing, international corporate restructuring, currency swaps and recapitalizations, hedging techniques, and international risk-management instruments.
+
+FIN351 - Financial Literacy
+Financial literacy is designed to educate students within the parameters of their personal financial goals and objectives, establishing a path into financial independence. Students will be exposed to how to make everyday decisions (e.g., rent versus buy a house or lease versus own a car) as well as understand credit cards, student loans, consumer purchasing decisions, insurance, and other financial decisions.
+
+FIN360 - Private Equity
+This course covers the foundation, mechanics and strategies for Private Equity (PE) and Venture Capital transactions. Private equity is a form of intermediation that takes investors’ capital and deploys it directly in a portfolio of private companies. Once the investment is made, the PE firm takes an active role in managing and monitoring the company prior to “exiting” that is, selling the firm at a premium to maximize returns of the initial shareholders (investors). The course covers the operations and organization of a PE firm from the fund formation to exit. It describes in considerable details the steps required for a successful implementation ofsourcing,funding,evaluating/investing and exiting a deal. The course outlines how private equity fits into the architecture of the financial/investment world.
+
+FIN440 - Credit Risk Analysis
+The course focuses on the firm’s credit worthiness. It is designed to allow students to experience the responsibilities of a credit analyst. Students will learn to interpret financial statements, identify a firm’s financial vulnerabilities and complete a full credit risk analysis. Upon course completion, students should be able to evaluate financial statements, determine the credit strength of the firm and answer the question “do you feel comfortable lending the company money.”.
+
+FIN450 - Personal Wealth Management
+The focus of this course will be on the logic and principles underlying personal financial management as well as implementing tools and techniques for achieving sound financial goals. Topics include: investment decision analysis, consumer credit, tax planning, actuarial opportunities, financial investment strategies, and retirement planning.
+
+======================================================================
+LAW
+======================================================================
+
+LAW101 - Law & Society
+This course analyzes “law in action”: how law works in the everyday lives of individuals and institutions by exploring the complex place of law and legal institutions in the United States. We will examine official legal institutions (such as courts and legislatures) and actors (including police, lawyers, judges) as well as the individuals whose lives are affected by law — those of us who come in contact with law as plaintiffs, witnesses, victims, or defendants. We will address the role that law plays in organizing contemporary life, including its influences on social and political interactions, how law constructs and responds to differences, and mediates, remedies, and reinforces unequal access to power.
+
+LAW102 - Law Lab
+This course provides opportunities for students to see how law operates in a variety of settings, from prisons to boutique law firms. Class meetings will include trips to museums, courtrooms, and legislatures, guest lectures by legal professionals, and other hands-on, experiential learning activities.
+
+LAW110 - American Legal Systems
+This course provides a comprehensive introduction to the American legal system and exposes students to the multiple forms of lawmaking and sources of legal and regulatory power present in America today. Students will learn to differentiate between common law created by judges, statutes and laws created by the legislature, and regulations promulgated by executive agencies. The class will explore the relationship between federal and state law, the role of federalism and the legal underpinnings of the checks and balances system that aims to keep equilibrium between the judicial, legislative, and executive branches. The course will also examine the American system of litigation and the structure of the court system, the jurisdiction of federal and state courts, and the litigation process.
+
+LAW135 - Foundations of Legal Research
+The course offers a hands-on, skills-based approach to help students learn to conduct research on legal topics efficiently and effectively. The course will introduce students to electronic resources available through Drexel and the web, including databases of primary materials (including state and federal laws, administrative regulations, and judicial opinions) and secondary sources (especially scholarly and news materials) commonly used in legal research.
+
+LAW201 - The Role of the Common Law in the American Legal System
+This class introduces students to the concept of common-law lawmaking, with focus on the areas of contract, tort (personal injury) and property. It will also address the history of how the common law developed from English law and provide a brief comparison to civil law systems used in other countries.
+
+LAW202 - Law Lab II
+The purpose of Law Lab is to help students understand law as a complex, dynamic system. This course will help students deepen their knowledge of and proficiency in addressing legal problems. Working alongside legal professionals, students will develop competence in different skills useful in law-related careers.
+
+LAW210 - Public Law: Legislation and Regulation
+This course is intended to introduce the student to lawmaking through statutes and agency regulation in the modern regulatory state. The course will analyze how statutes are created and passed and provide students with an introduction to statutory interpretation. It will also introduce students to the administrative state, describing the relationship between administrative agencies and other branches of government and discussing the creation and enforcement of regulation.
+
+LAW211 - Public Law II
+This course introduces students to foundational concepts in public law, such as the types of conflicts courts can adjudicate, how individuals and groups gain access to courts, identifying state actors, and the role of due process in legal proceedings.
+
+LAW215 - Law & Religion in America Today
+Despite the official separation of church and state, religious questions often arise and need to be adjudicated in secular courts. This course explores which rights are protected by the Constitution’s free exercise clause and examines the boundaries of religion and religious protections in a secular context. Specifically, the course examines the ways in which secular American courts handle issues that arise in communities that follow religious law but also use the civil courts to settle their disputes. Students will study the ways in which secular courts must decide questions from marriage and divorce to raising children and custody issues in a wide variety of faith communities and how those courts incorporate or distance themselves from the religious frameworks in which those disputes arise.
+
+LAW216 - Regulating Families
+The course provides an introduction to the law and legal rights of family members. It explores family law issues such as how laws regulate marriage, divorce, and child custody. Students will be introduced to proceedings in family court as well as out-of-court alternatives for resolution of disputes.
+
+LAW217 - Sex, Gender, Sexuality & the Law
+This course examines US law, court decisions, and current controversies related to the rights—and the denial of rights—of people in the US based on sex, sexual conduct, sexual orientation, and gender identity and expression.
+
+LAW230 - Introduction to Trial Skills
+This course will introduce students to skills needed to be effective advocates in the courtroom. Students will learn how to craft a trial theory with an emphasis on the storytelling aspect of a trial. Students will practice all stages of a trial and be introduced to evidence, objections, and arguing motions. Students will be required to present regularly to develop their skills.
+
+LAW260 - Tenants' Rights and Organizing
+Housing is a basic human need that affects mental and physical health, education and employment opportunities, and access to resources, but our laws often treat it as a commodity and an instrument of exclusion. This course will provide an introduction to the laws, policies, and politics that directly affect low-income tenants in Philadelphia. We will examine, among other things, evictions and other forms of displacement, the government systems and officals that create and enforce - or fail to enforce - the laws, and how Philadelphia tentants are organizing for change.
+
+LAW301 - [WI] Legal Reasoning
+This class introduces students to the study of legal reasoning, including topics such as: the basic forms of argument, reasoning and inference typically found in legal materials; the nature of precedent and the relationship of normative arguments in law to conceptions of justice.
+
+LAW304 - Comparative Legal Institutions
+This course complements students’ study of US law by expanding their understanding of international legal systems, institutions, and individual and group rights. Students will learn about judicial institutions in various nations and examine how similar issues are handled in countries with different legal structures and guarantees.
+
+LAW305 - Mediation, Arbitration, and the Law of Alternate Dispute Resolution
+This course explores the theory, practice and law of mediation and arbitration, with an emphasis on the roles that both non-lawyers and lawyers play in these processes. The course will include simulated mediations and arbitrations to foster a deeper understanding of the material and to develop skills in resolving disputes without litigation.
+
+LAW310 - Environmental Law
+This course focuses on how legal institutions have been used to respond to environmental problems. It provides a basic introduction to federal environmental laws relevant to air and water pollution, hazardous and solid waste and endangered species.
+
+LAW312 - Immigration Law
+This course examines how the U.S. immigration system makes legal determinations about who is permitted to enter the United States, and who is forced to leave. Readings focus on statutes, court cases, and administrative regulations to understand how immigration law functions in theory and in practice.
+
+LAW315 - Power, Professionalism, & the Law
+This course offers a critical perspective on the history, current status, and practices of the legal profession. It examines the roles attorneys and other professionals working in legal settings play in relation to clients, colleagues, and each other.
+
+LAW320 - Intro to Tax Theory and Policy
+This course will provide an introduction to the study of tax theory and policy. The course will begin by examining the economic and political factors that shape the design of tax systems - in short, students will look at why taxes exist and what they do. The course will then discuss the major types of taxes and their economic effects, examples include the income tax, consumption tax, and the property tax. Throughout the course, students will explore the trade-offs involved in tax policy and consider how to evaluate the fairness and efficiency of different tax systems and choices. This course is not intended for Lebow College of Business students, unless student has a dual major in Law or a Law minor.
+
+LAW330 - Rules of Evidence
+Students will develop a working understanding of the most commonly used federal rules of evidence. At the end of this course, students will be able to identify common evidentiary issues and argue for the admissibility or inadmissibility of evidence under the rules of evidence covered in class.
+
+LAW340 - Regulating the Commons
+This course focuses on the notion of the commons and how commonly owned resources should be regulated. It focuses on environmental regulation as the paradigm of commons regulation before turning to the notion of regulating the “cybercommons”.
+
+LAW360 - Advanced Trial Skills
+This course will teach students to perform advanced trial skills based on strategic case themes and theories. Students will deepen their understanding of and skills in conducting direct and cross-examination of lay, party, and expert witnesses, opening and closing statements, making objections, and introducing exhibits. The course will culminate with each student performing in a mock trial.
+
+LAW370 - Trial Skills Practicum
+This two-credit course recognizes the intellectual benefits of putting theory into practice. As members of Drexel’s competitive Mock Trial team, students put into use the knowledge they have gained through their LAW and Trial Skills (TRSK) courses. The Practicum requires students to demonstrate mastery of both general knowledge about US legal systems and specific information related to litigation skills. Student draw on their knowledge of US criminal and civil legal systems, demonstrate their understanding of federal rules of evidence, work in teams to develop case theories, and develop skills in legal research, writing, and verbal presentation.
+
+LAW375 - Trial Skills Practicum II
+This four-credit course recognizes the intellectual benefits of putting theory into practice. As members of Drexel’s competitive Mock Trial team, students put into use the knowledge they have gained through their LAW and Trial Skills (TRSK) courses. The Practicum requires students to demonstrate mastery of both general knowledge about US legal systems and specific information related to litigation skills. Student draw on their knowledge of US criminal and civil legal systems, demonstrate their understanding of federal rules of evidence, work in teams to develop case theories, and develop skills in legal research, writing, and verbal presentation.
+
+LAW495 - [WI] Capstone Seminar in Law
+The capstone seminar is an opportunity for students to produce an independent paper on a topic of their choice. Students will work with the instructor to produce a paper suitable for use as a writing sample when applying for jobs and/or graduate programs.
+
+======================================================================
+MATH
+======================================================================
+
+MATH100 - Fundamentals of Mathematics
+Course covers properties of real numbers, algebraic expressions, rational expressions, linear and quadratic functions and graphs. This course is intended to give students the background needed to enroll in MATH 101 .
+
+MATH101 - Introduction to Analysis I
+Covers linear, quadratic, exponential, and logarithmic functions; systems of linear equations; elementary linear programming; matrix algebra; inverse; and mathematics of finance.
+
+MATH102 - Introduction to Analysis II
+Covers limits, continuity, derivatives, indefinite and definite integrals, and applications.
+
+MATH105 - Algebra, Functions, and Trigonometry
+Properties of real numbers, algebraic expressions, rational expressions, linear and quadratic functions and graphs, and additional topics from algebra. Topics from geometry and trigonometry essential for the study of calculus.
+
+MATH107 - Probability and Statistics for Liberal Arts
+Probability and statistics in everyday life. The pitfalls of interpreting statistical data. A basic introduction to probability, chance, and gambling. Examples include coin-tossing, dice and roulette wheels.
+
+MATH108 - Mathematics for Nursing Professionals
+Math foundations needed in the calculation of dosages and solutions of medications. Topics include systems of measurement and calculating dosages involving tablets, capsules, liquids, and powders.
+
+MATH110 - Precalculus
+Reviews topics from algebra, geometry, and trigonometry essential for the study of calculus. For students planning to take Calculus I.
+
+MATH116 - Calculus and Functions I
+This is the first course in a two-term sequence designed to introduce students to key concepts from differential calculus while reviewing essential topics from algebra, geometry, and precalculus. Material includes limits and derivatives of algebraic functions and applications. Some students may need a one-credit concurrent practicum course ( MATH 111 ) depending on their calculus exam score and summer preparatory review participation.
+
+MATH117 - Calculus and Functions II
+This is the second course in a two-term sequence designed to introduce students to key concepts from differential calculus while reviewing essential topics from algebra, geometry, and precalculus. Material includes limits and derivatives of transcendental functions and applications.
+
+MATH121 - Calculus I
+Functions, limits and continuity, derivatives, trancendental functions, and applications.
+
+MATH122 - Calculus II
+Definite integrals, Fundamental Theorem of Calculus, integration techniques, applications of integration, numerical integration and differential equations.
+
+MATH123 - Calculus III
+Differential equations, Taylor's theorem, sequence and series, convergence, power series.
+
+MATH171 - Introduction to Analysis A
+Polynomials (including linear and quadratic functions), exponential and logarithmic functions, financial applications, matrices, inverse matrices, and solutions of linear systems.
+
+MATH172 - Introduction to Analysis B
+Matrices, inverse matrices, and solutions of linear systems, limits, continuity, rates of change and derivatives, techniques of differentiation.
+
+MATH173 - Introduction to Analysis C
+Applications of differentiation (including graphing and optimization), definite and indefinite integrals, techniques of integration, applications of integration.
+
+MATH180 - Discrete Computational Structures
+Covers basic concepts of discrete mathematics that are important to computing, including elementary set theory, recurrence relations, and graph theory.
+
+MATH200 - Multivariate Calculus
+Vectors, curves, partial derivatives, gradient, constrained optimization, coordinate system, multiple integrals, and applications.
+
+MATH201 - Linear Algebra
+Systems of linear equations, matrix algebra, determinants, vector spaces, eigenvalues and eigenvectors, orthogonality, diagonalization, applications.
+
+MATH205 - Survey of Geometry
+Axiomatic approach to geometry: plane geometry, transformational geometrics, and an introduction to classical non-Euclidean geometries. Includes experimental approaches using appropriate software tools.
+
+MATH210 - Differential Equations
+Covers solution methods and properties for scalar and vector differential equations. Topics include linear and nonlinear equations, numerical methods, separation of variables, and transform methods.
+
+MATH220 - [WI] Introduction to Mathematical Reasoning
+A transition course that develops the reasoning skills necessary for later courses. Emphasizes writing and presentation skills. Topics taken from set theory, logic, induction, relations, functions, and properties of the real number system.
+
+MATH221 - Discrete Mathematics
+Elementary set theory, combinatorics, elementary number theory, graphs, and special topics chosen from formal language theory, graph algorithms, coding theory, and other applications.
+
+MATH222 - [WI] Combinatorics
+Select combinatorial topics such as recurrence relations, generating functions, inclusion-exclusion, and graph theory. Emphasis on techniques for writing mathematical arguments and proofs.
+
+MATH238 - History of Mathematics
+This course explores the history of mathematical concepts. Both the people involved and the environment in which the developments took place will be studied. Mathematics from the time of Babylonia to the present will be discussed. The presentation will take a thematic approach, which may vary each term.
+
+MATH239 - Mathematics for the Life Sciences
+A broad survey of mathematical topics that are fundamental for application in the life science: multivariate calculus, differential equations, elementary probability. Emphasis on application.
+
+MATH250 - Mathematics of Investment and Credit
+Interest Rate Measurement, Valuation of Annuities, Loan Repayment,Bond Valuation Recommended for students taking actuarial exam FM2.
+
+MATH261 - Linear Algebra
+Covers matrix arithmetic systems of linear equations, including vector spaces, coordinate systems, determinants, characteristic value problems, and Euclidean spaces, and application to quadratic forms and linear differential equations. Problems from engineering and science will be solved using applications such as MATLAB during the lab.
+
+MATH262 - Differential Equations
+Covers solutions of first-order equations, undetermined coefficient and variation of parameter methods of solution of higher order linear equations, systems of equations, and Laplace transform. Problems from engineering and science will be solved using applications such as MATLAB during the lab.
+
+MATH285 - Differential Equations II
+nan
+
+MATH291 - Complex and Vector Analysis for Engineers
+Complex and Vector Analysis for Engineers. Covers gradient, divergence, and curl; integral theorems curvilinear coordinates, complex differentiation and integration, Cauchy's Theorem, power series, residues and applications.
+
+MATH300 - Numerical Analysis I
+The course covers root finding and fixed points, polynomial interpolation, splines, numerical integration and numerical differentiation. The course emphasizes computational solutions.
+
+MATH301 - Numerical Analysis II
+A continuation of MATH 300 . This course covers numerical solutions of initial value problems for ordinary differential equations, boundary value problems, and data approximation including least squares fit and the Fast Fourier Transform.
+
+MATH304 - Numerical Linear Algebra
+This course covers the mathematics of numerical methods for solving problems in linear algebra. Topics include direct and iterative methods for solving linear systems, matrix factorizations, numerical methods for finding eigenvalues, singular value decomposition, and an introduction to methods for solving nonlinear systems.
+
+MATH305 - Introduction to Optimization Theory
+Provides a broad survey of mathematical techniques in optimization theory used in operations research and management science. Includes topics selected from the following categories: linear programming, integer programming, network flows, and nonlinear programming.
+
+MATH310 - Probability and Statistics
+Not open to mathematics or computer science majors. Covers probability, probability distribution of discrete and continuous random variables, moment-generating functions, distribution of sample statistics, estimation and statistical tests, tests for goodness of fit, and regression analysis.
+
+MATH311 - Probability and Statistics I
+Discrete and continuous probability distributions, conditional probabilities, expected value and variance, joint probability distributions, discrete marginal distributions.
+
+MATH312 - Probability and Statistics II
+This course covers joint & marginal distributions for continuous random variables, distributions of functions of random variables, moment-generating function technique, the central limit theorem. Estimation, consistency, unbiasedness, maximum likelihood, and simple linear regression.
+
+MATH313 - Probability and Statistics III
+This course covers confidence intervals, minimum variance unbiased estimation, hypothesis testing, type I and type II errors, likelihood ratio tests, tests for means and variances. Chi-square goodness-of-fit tests, categorical data analysis, and analysis of variance.
+
+MATH316 - Mathematical Applications of Symbolic Software
+Mathematical Applications of Symbolic Software. Topics from calculus are investigated via complex problems requiring the use of symbolic mathematical software, primarily Maple. Numerical, graphical, and algebraic approaches are integrated. Limits, derivatives, root-finding, integration, and infinite series are explored in this context.
+
+MATH318 - [WI] Mathematical Applications of Statistical Software
+Mathematical Applications of Statistical Software. Applications of modern statistical technologies and software, such as SAS, are used to describe and analyze data. Some topics covered are data management, collecting data, inferences for single and multiple population means, proportions count data, regression, correlation and nonparametric statistical methods.
+
+MATH319 - Techniques of Data Analysis
+An applied course that considers the acquisition, analysis, visualization, and presentation of data. Emphasizes computation.
+
+MATH320 - Actuarial Mathematics
+Covers probability in a risk management context. Univariate probability distribution including binomial, negative binomial, Poisson, uniform, exponential, normal, lognormal, Pareto, and Weibull distributions. Multivariate distributions including conditional and marginal probability distributions, joint moment generating functions, probability and moments for linear combinations of independent random variables and related topics.
+
+MATH321 - Vector Calculus
+Covers vector algebra; gradient, divergence, curl, and curvilinear coordinates; Green's theorem, divergence theorem, and Stokes' theorem; and applications.
+
+MATH322 - Complex Variables
+Introduces functions of one complex variable. Topics include the basic properties of analytic functions, power series, integration, residues and poles, and conformal mapping with applications.
+
+MATH323 - Partial Differential Equations
+Covers basic concepts and solution techniques for the standard partial differential equations of mathematical physics.
+
+MATH331 - Abstract Algebra I
+Covers theory of groups, homomorphism and isomorphism, theory of rings, integral domains, ideals, unique factorization, and theory of fields.
+
+MATH332 - Abstract Algebra II
+Covers further topics in abstract algebra, including canonical decomposition of linear transformation, bilinear forms, multilinear algebra and determinants, finite fields, and selected short subjects.
+
+MATH387 - Linear Algebra II
+Covers linear transformations, including kernel and range; eigenvalues and eigenvectors; diagonalization of symmetric matrices; and application to differential equations, quadratic forms, and Markov chains. Fall.
+
+MATH401 - Elements of Modern Analysis I
+Covers the real number system, elementary topology, limits, infinite series, continuity, derivatives, and the Riemann integral.
+
+MATH402 - Elements of Modern Analysis II
+Covers continuation of integration theory, improper integrals, sequences and series, power series, and uniform convergence.
+
+MATH410 - Scientific Data Analysis I
+Fundamental principles and applications of statistics for scientific data analysis. Topics include data exploration, principles of probability distributions, Central Limit Theorem, hypothesis testing, z, t and F tests, one-way analysis of variance, linear regression, and contingency table analysis. Programming statistical applications in R will be included.
+
+MATH411 - Scientific Data Analysis II
+Scientific data analysis and experimental design. Topics include multiple regression and model selection, nonlinear and logistic regression, analysis of covariance, multi-factor analysis of variance, nested, factorial and repeated measures experimental designs, random effects, and introduction to bootstrap methods and randomization tests. Programming statistical applications in R will be included.
+
+MATH422 - Introduction to Topology
+Covers topological space, metric spaces, function, continuity, compactness, and connectedness.
+
+MATH449 - Mathematical Finance
+This course is an introduction to the mathematics of finance. The main topics include: fixed income mathematics (duration, convexity, compounding conventions, immunization of bond portfolios, yield curve stripping), foundations of the arbitrage theory (pricing of futures and forwards, swaps, put/call parity) and introduction to stochastic derivative pricing (Black-Scholes and beyond).
+
+MATH450 - Introduction to Graph Theory
+Introduction to Graph Theory. Topics covered include paths and cycles, Eulerian graphs, Hamiltonian graphs, trees, matching, coloring, planarity, and some additional topics in special graphs such as interval graphs.
+
+MATH475 - Cryptography
+Classic cryptosystems, elementary number theory, RSA, ElGamal, discrete logarithms, digital signatures, plus a special topic selected from elliptic curves, information theory, and quantum cryptography.
+
+MATH483 - Introduction  to Monte Carlo Methods
+Covers system simulation, Monte Carlo methods, discrete event modeling techniques, queuing models, programming considerations, statistical definitions and concepts, random number generation, output analysis, and design of computer experiments.
+
+MATH489 - Tensor Calculus
+Covers tensor algebra, including coordinate transformations, fundamental quadratic form, covariant and contravariant tensors, Riemannian metric, and applications.
+
+======================================================================
+SE
+======================================================================
+
+SE181 - Introduction to Software Engineering and Development
+Introduces advanced software development fundamentals including memory management, typing and scoping, datastores, software testing, and security, as well as user-centric design and user experience. This course will be taught using a specified programming language of instruction.
+
+SE201 - Introduction to Software Engineering and Development
+Introduces advanced software development fundamentals including memory management, typing and scoping, datastores and software testing. This course will be taught using a specified programming language of instruction.
+
+SE210 - Introduction to Requirements Engineering
+Study of the principles, practices, and techniques used to gather system requirements and document them in a Software Requirements Specification (SRS). Includes techniques for requirements discovery such as user interviews and prototyping, and elaboration techniques such as scenario-based modelling, behavioral modeling, and class-based modeling. Introduces approaches for organizing and expressing software requirements in the SRS.
+
+SE211 - Introduction to Software Design
+This course serves as an introduction to the software design discipline. The course takes a top-down approach from high-level (or architectural) design to low-level (or detailed) design. It introduces design principles and fundamentals of software design, such as modularization, abstraction, coupling, and cohesion. Further, it examines facilities of OO programming languages such as abstract classes, inheritance, interfaces, and polymorphism and explains how they help us create extensible and easy to maintain software components. The course introduces both architectural styles and design patterns and prepares the students for subsequent, more advanced courses in software design. Finally, the course introduces the design process related to human-computer interfaces.
+
+SE310 - Software Design
+Study of fundamental principles and patterns of software design, emphasizing the creation of effective abstractions and highly modular systems. Introduces software design as a decision-making process, preparing students to manage the inevitable complexities and changes in large-scale, real-world software projects.
+
+SE311 - Software Architecture
+Study of fundamental software architecture concepts and state-of-the-art practices, including architecture patterns and styles, component-based software engineering, distributed software architectures, and architecture modeling and analysis. Students will learn to architect resilient and evolvable software through a blend of theoretical learning and practical exercises.
+
+SE320 - Software Verification and Validation
+Presents theory and practice of software testing. Covers structural testing including such topics as path testing, dataflow testing, logic based testing, syntax testing, program slicing, mutation testing, fault injection, program perturbation, and testing tools. Discusses techniques for test construction and test suite evaluation, and validation against requirements and design models. Also covers methods of inspection and review at various phases of the software lifecycle.
+
+SE410 - Software Evolution
+Covers issues related to change in software systems. Addresses principles and techniques of corrective software maintenance, software enhancements, and software product family. Introduces students to issues of change in large software systems including configuration control, change and product management.
+
+SE420 - Open Source Software Engineering
+Explores tools, techniques, process, and culture of free and open source software (FOSS) projects. Addresses open source project evaluation, business models, and FOSS as a source of software engineering innovation. Includes student participation in an existing humanitarian FOSS project. Introduces concepts of computing for social good.

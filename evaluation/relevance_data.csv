@@ -1,0 +1,31 @@
+query,relevant_courses,query_type,split
+using mathematics to optimize real-world systems,MATH200|MATH305|ECON248|ECON348,semantic,test
+law regulation business policy,LAW110|LAW210|LAW320|FIN321,lexical,test
+understanding how laws affect companies and markets,LAW110|LAW210|LAW320|FIN321|ECON338,semantic,test
+deep learning neural networks computer vision,CS180|CS380|CS482|DSCI471,lexical,test
+understanding how central banks affect the economy,ECON202|ECON321|ECON331|ECON354|FIN325,semantic,validation
+building predictive intelligent systems,CS180|CS380|CS383|CS481|CS486|DSCI351|DSCI471,semantic,validation
+designing and maintaining large software systems,SE201|SE311|SE410,semantic,test
+understanding how government policy affects markets,ECON301|ECON331|ECON334|ECON351|ECON354|ECON380,semantic,test
+using data to predict future trends,ECON350|ECON360|MATH319|MATH410|MATH411,semantic,validation
+software architecture design maintenance,SE211|SE310|SE311|SE410,lexical,validation
+embedded systems microcontrollers hardware,CS314|ECEC204|ECEC356|ECEC402,lexical,validation
+finance investments portfolio markets,FIN335|FIN341|FIN342|MATH449,lexical,test
+data analysis statistics forecasting,ECON350|ECON360|MATH318|MATH319|MATH410|MATH411,lexical,validation
+investment portfolio construction and managing financial risk,FIN341|FIN342|MATH449,semantic,validation
+I want to build computers that interact with physical devices,CS314|ECEC204|ECEC356|ECEC402,semantic,validation
+low-level processor performance and hardware optimization,CS352|ECEC355|ECEC412|ECEC414|CS476,semantic,test
+money banking monetary policy,ECON202|ECON321|ECON331|ECON354|FIN325,lexical,validation
+software engineering programming systems,SE181|SE201|SE311|SE410|CS377,lexical,validation
+building models that learn patterns from images and data,CS383|CS482|DSCI471|ECEC486|ECEC487,semantic,test
+business strategy management decision making,BUSN101|BUSN111|ECON330|FIN301,lexical,validation
+digital logic processors computer organization,CS281|CS352|ECEC302|ECEC355|ECEC412,lexical,test
+learning how to choose investments and manage risk,FIN323|FIN330|FIN341|FIN342|FIN450,semantic,test
+portfolio management investments financial risk,FIN321|FIN323|FIN330|FIN341|FIN342,lexical,test
+I want to understand how CPUs execute instructions,CS281|CS352|ECEC355|ECEC412,semantic,test
+computer architecture embedded systems processors,CS352|ECEC355|ECEC356|ECEC412|ECEC414|CS476,lexical,test
+designing large programs that are easier to modify over time,SE211|SE310|SE311|SE410,semantic,validation
+learning how companies make strategic decisions,BUSN111|ECON330|FIN301|FIN302,semantic,validation
+economics markets policy,ECON201|ECON202|ECON203|ECON301|ECON334,lexical,test
+optimization calculus mathematical modeling,MATH200|MATH305|ECON248|ECON348,lexical,test
+machine learning artificial intelligence data science,CS180|CS380|CS383|CS482|CS486|DSCI471,lexical,validation
