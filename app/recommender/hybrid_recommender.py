@@ -178,6 +178,9 @@ class HybridRecommender:
 
                 "department":
                     course["department"],
+                    
+                "description":
+                    course["description"],
 
                 "tfidf_score":
                     float(
